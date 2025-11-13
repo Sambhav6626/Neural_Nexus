@@ -1,3 +1,5 @@
 .venv/
 Audio/
 aug_data/
+Data/Aug_GUJ_data/
+Data/Aug_MH_data/

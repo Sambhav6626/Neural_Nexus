@@ -1,0 +1,10 @@
+{
+  "source_file": "/content/clean_marathi_wavs/mrt_02484_01896144552.wav",
+  "amr_codec": "amr_wb",
+  "bitrate": "4.75k",
+  "opus_loss_percent": 10,
+  "channel_noise_file": null,
+  "snr_db": 5,
+  "sample_rate": 16000,
+  "timestamp": "20251112_164627"
+}

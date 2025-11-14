@@ -8,7 +8,7 @@ This project simulates real-world telephonic audio degradation to create realist
 
 - **AMR-WB/AMR-NB Codec Simulation**: Realistic compression artifacts
 - **Packet Loss & PLC Effects**: Network-induced audio dropouts and concealment
-- **Channel Noise Addition**: Background noise typical in telephonic communications
+- **Channel Noise Addition**: Background noise typical in telephonic communications 
 - **Quality Assessment Metrics**: Comprehensive evaluation using PESQ, STOI, and spectral analysis
 - **Visualization Tools**: Detailed spectrograms and power spectral density analysis
 

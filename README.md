@@ -1,4 +1,4 @@
-# Neural Nexus - Telephonic Audio Quality Simulation & Evaluation
+JMASKLDMASL# Neural Nexus - Telephonic Audio Quality Simulation & Evaluation
 
 A comprehensive toolkit for simulating and analyzing telephonic audio degradation patterns, including codec compression, packet loss concealment (PLC), and channel noise effects. This project provides tools for audio augmentation, quality assessment, and visualization of telephonic communication artifacts.
 
